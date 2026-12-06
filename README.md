@@ -1,5 +1,9 @@
 # The World in One Day — 6 December 2026
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/canbejo/world-in-one-day-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/canbejo/world-in-one-day-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
 Editorial broadsheet front-page poster (`1024×1024` PNG) summarizing verified world news from **Sunday, 6 December 2026**, rendered deterministically with Pillow, local system fonts, and original procedural cartography and category icons.
 
 ## Files
